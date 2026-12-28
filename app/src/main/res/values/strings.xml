@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FrameAI Pro</string>
+    <string name="looking">LOOKING...</string>
+    <string name="found_shot">Found a shot</string>
+    <string name="take_photo">TAKE THE PHOTO</string>
+</resources>
